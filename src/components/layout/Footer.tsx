@@ -63,7 +63,16 @@ export const Footer = () => {
                 className="flex items-center gap-2 text-muted-foreground hover:text-primary text-sm transition-colors"
               >
                 <Mail className="w-4 h-4" />
-                contact@tvr-project.com
+                ola145.bergaoui@gmail.com
+                
+              </a>
+              <a 
+                href="mailto:contact@tvr-project.com" 
+                className="flex items-center gap-2 text-muted-foreground hover:text-primary text-sm transition-colors"
+              >
+                <Mail className="w-4 h-4" />
+                nadaabidi2003@gmail.com
+                
               </a>
               <div className="flex gap-3 pt-2">
                 <a 
